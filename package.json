@@ -1,0 +1,19 @@
+{
+  "name": "chord-lab",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "test": "node --test"
+  },
+  "devDependencies": {
+    "vite": "^8.3.4"
+  },
+  "dependencies": {
+    "tonal": "^6.5.1",
+    "tone": "^15.1.22"
+  }
+}
